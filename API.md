@@ -85,7 +85,7 @@ This is just a normal `List<T>` from `System.Collections.Generic`, the only diff
 This collection (a subtype of `UnsafeList<T>`) calls an update method on each element every frame with a configurable delay. 
 Each element must be a subtype of the `IUpdateableElement` interface.
 
-# SwitchContainer
+# Custom Toggles
 The `SwitchContainer` class is used to configure custom player functions, which range from changing Remote Admin visibility to to the ability to configure position synchronization.
 - Commands can be used to change values of these switches.
 
