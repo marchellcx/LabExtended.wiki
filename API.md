@@ -74,9 +74,6 @@ public void PlayClip()
 }
 ```
 
-### Events
-You can keep track of your playback using events defined in the `AudioPlayer` class.
-
 # Collections
 LabExtended adds some custom collections, mostly for the purpose of optimization and convenience.
 
@@ -88,33 +85,7 @@ This is just a normal `List<T>` from `System.Collections.Generic`, the only diff
 This collection (a subtype of `UnsafeList<T>`) calls an update method on each element every frame with a configurable delay. 
 Each element must be a subtype of the `IUpdateableElement` interface.
 
-# Containers
-LabExtended provides developers with classes meant to "contain" properties specific to a function in order to reduce clutter in the main `ExPlayer` class.
-## AmmoContainer
-Provides helper methods meant to check and modify ammo count.
-
-## EffectContainer
-Provides helper methods used to check effect properties (also provides a property for every in-game effect so you don't have to look it up in a dictionary every time you need to access it).
-- Also provides methods for managing Custom Effects.
-
-## InventoryContainer
-Provides a lot of helper methods and properties used to keep track and manage inventory items.
-
-## PositionContainer
-Provides position-related methods.
-
-## RoleContainer
-Provides role-related methods.
-
-## StatsContainer
-Provides a property for every player stat
-- Also provides properties to directly set the values of these stats (like `MaxHealth`, `CurStamina`, etc.)
-
-## SubroutineContainer
-Provides a property for every role subroutine the game contains
-- These properties are not cached but rather looked up every time it's getter is called.
-
-## SwitchContainer
+# SwitchContainer
 The `SwitchContainer` class is used to configure custom player functions, which range from changing Remote Admin visibility to to the ability to configure position synchronization.
 - Commands can be used to change values of these switches.
 
